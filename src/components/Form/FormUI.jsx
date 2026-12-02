@@ -1,4 +1,5 @@
 import "./FormUI.css";
+import { ModalSucces } from "./ModalSuccess/ModalSuccess.jsx";
 
 export const FormUI = ({onChange, onSubmit, onReset, errors, formData, enviado}) => {
      return (
@@ -6,7 +7,7 @@ export const FormUI = ({onChange, onSubmit, onReset, errors, formData, enviado})
                 <div className="contact-container">
                     <div className="form-header">
                         <h2>Contacto</h2>
-                        <p>Complete con tus datos para poder comunicarte con nosotros</p>
+                        <p>Complete con tus datos y deja un mensaje para poder comunicarte</p>
                     </div>
 
                     <form class="form-contact"  onSubmit={onSubmit}>
@@ -67,15 +68,7 @@ export const FormUI = ({onChange, onSubmit, onReset, errors, formData, enviado})
                             </div>
                         )}
 
-                        {enviado && (
-                            <div className="modal-success">
-                                <div className="modal-content">
-                                    <h5><b>¡Envio Exitoso!</b></h5>
-                                    <p>Gracias por comunicarte. Tu mensaje se ha enviado correctamente</p>
-                                </div>
-                            
-                            </div>
-                        )}
+                        {enviado && <ModalSucces titulo="¡Envio Exitoso!" mensaje="Gracias por comunicarte. Tu mensaje se ha enviado correctamente" />}
                     </form>
                 </div>
             </section>

@@ -3,7 +3,7 @@
     "id": 1,
     "nombre": "Campera Nike Club",
     "descripcion": "Campera Para Hombre Nike Club Negro",
-    "precio": "18.500",
+    "precio": 18500,
     "talles": ["S", "M", "L", "XL"],
     "imagen": "img/img-1.png",
     "categoria": "Remeras"
@@ -12,7 +12,7 @@
     "id": 2,
     "nombre": "Buzo Nike",
     "descripcion": "Buzo Nike Para Hombre Club Moda Negro",
-    "precio": "18.500",
+    "precio": 18500,
     "talles": ["S", "M", "L", "XL"],
     "imagen": "img/img-2.png",
     "categoria": "Buzos"
@@ -21,7 +21,7 @@
     "id": 3,
     "nombre": "Short Fútbol Hombre Nike Dri-fit",
     "descripcion": "Short Fútbol Hombre Nike Dri-fit Negro Bv6855-010",
-    "precio": "42.000",
+    "precio": 42000,
     "talles": ["S", "M", "L", "XL"],
     "imagen": "img/img-3.png",
     "categoria": "Shorts"
@@ -30,7 +30,7 @@
     "id": 4,
     "nombre": "Gorra Jordan blanca",
     "descripcion": "Gorra Jordan Blanca ajustable cod-100.",
-    "precio": "45.000",
+    "precio": 45000,
     "talles": ["M", "L", "XL", "XXL"],
     "imagen": "img/img-4.png",
     "categoria": "Gorras"
@@ -39,7 +39,7 @@
     "id": 5,
     "nombre": "Zapatillas Nike Infinity",
     "descripcion": "Zapatillas Nike Infinity G Golf Caballero. Golflab",
-    "precio": "52.000",
+    "precio": 52000,
     "talles": ["38", "40", "42", "44", "46"],
     "imagen": "img/img-5.png",
     "categoria": "Zapatillas"
@@ -48,7 +48,7 @@
     "id": 6,
     "nombre": "Pantalón Nike Sportswear Club",
     "descripcion": "Pantalón Nike Sportswear Club French Terry Joggers",
-    "precio": "54.000",
+    "precio": 54000,
     "talles": ["38", "40", "42", "44", "46"],
     "imagen": "img/img-6.png",
     "categoria": "Pantalones"
@@ -57,7 +57,7 @@
     "id": 7,
     "nombre": "Remera Nike Blanca",
     "descripcion": "Remera Nike Para Hombre Blanco 100",
-    "precio": "58.000",
+    "precio": 58000,
     "talles": ["36", "38", "40", "42", "44"],
     "imagen": "img/img-7.png",
     "categoria": "Remeras"
@@ -66,7 +66,7 @@
     "id": 8,
     "nombre": "Buzo Nike Sportswear",
     "descripcion": "Buzo Nike Sportswear Club Para Hombre 613.",
-    "precio": "56.000",
+    "precio": 56000,
     "talles": ["36", "38", "40", "42", "44"],
     "imagen": "img/img-8.png",
     "categoria": "Buzos"
@@ -75,7 +75,7 @@
     "id": 9,
     "nombre": "Shorts Nike",
     "descripcion": "Shorts Nike Totality Para Hombre Verde Fb4196-320",
-    "precio": "68.000",
+    "precio": 68000,
     "talles": ["S", "M", "L", "XL"],
     "imagen": "img/img-9.png",
     "categoria": "Shorts"
@@ -84,7 +84,7 @@
     "id": 10,
     "nombre": "Campera Nike Sportswear",
     "descripcion": "Campera Nike Sportswear Club Para Hombre Gris 068",
-    "precio": "62.000",
+    "precio": 62000,
     "talles": ["S", "M", "L", "XL"],
     "imagen": "img/img-10.png",
     "categoria": "Camperas"

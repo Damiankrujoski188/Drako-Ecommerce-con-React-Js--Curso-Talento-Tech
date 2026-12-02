@@ -1,9 +1,11 @@
 import {Link} from "react-router-dom";
 import "./Nav.css";
-
-
+import { useCart } from "../Context/CartContext";
 
 export const Nav = () => {
+    const {getTotalItems} = useCart();
+    const totalItems = getTotalItems();
+
     return(
         <nav className="navbar">
             <ul className="container-nav">
@@ -23,7 +25,9 @@ export const Nav = () => {
                     </a>
                 </li> */}
                 <li>
-                    <Link to={"/carritoProductos"} className="btn cart">Carrito<span>0</span></Link>
+                    <Link to={"/carritoProductos"} className="btn cart">
+                        Carrito <span>{totalItems}</span>  
+                    </Link>
                 </li>
             </ul>
         </nav>

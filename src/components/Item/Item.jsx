@@ -14,7 +14,7 @@ export const Item = ({nombre, descripcion, precio, imagen, categoria, children }
                 <p className="card-description">{descripcion}</p>
                 
                 <div className="price-row">
-                    <p className="card-price">${precio}</p>
+                    <p className="card-price">${Number(precio).toLocaleString("es-AR")}</p>
                     {/* <span className="old-price">$20.000</span> */}
                 </div>
 
