@@ -80,6 +80,29 @@
     width: 100%;
 }
 
+/* Columna */
+.cards-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
 
+/* Imagen */
+.cards-row .card-img {
+    width: 35%;
+    height: 180px;
+    flex-shrink: 0;
+}
+
+/* Información */
+.cards-row .card-body {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Imagen sin zoom en la presentación horizontal */
+.cards-row .card-img img {
+    height: 100%;
+}
 
 

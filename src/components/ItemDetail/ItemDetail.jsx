@@ -9,7 +9,7 @@ export const ItemDetail = ({item}) => {
         <section className="container-detail">
             <h2 className="detail-title">Detalles de producto {item.nombre}</h2>
             <article className="card-detail">
-                <Item {...item}>
+                <Item {...item} clase= "row">
                     <button className="addCart" onClick={() => {addItem(item)}}>Agregar al carrito</button>
                 </Item>
             </article>

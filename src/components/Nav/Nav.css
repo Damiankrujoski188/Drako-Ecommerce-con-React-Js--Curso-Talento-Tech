@@ -47,10 +47,10 @@
     align-items: center;
     justify-content: center;
     background-color: #111;
-    font-size: 11px;
-    padding: 5px;
-    min-width: 20px;
-    min-height: 20px;
+    font-size: 9px;
+    padding: 2px;
+    min-width: 18px;
+    min-height: 18px;
     border-radius: 50%;
     color: #fff;
 }

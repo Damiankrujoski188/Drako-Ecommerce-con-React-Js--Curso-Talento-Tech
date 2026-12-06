@@ -9,8 +9,7 @@ export const CartSummary = () => {
             <p>Productos: ${total.toLocaleString("es-AR")}</p>
             <p>Envio estimado: ${envio.toLocaleString("es-AR")}</p>
             <p>TOTAL: ${(total + envio).toLocaleString("es-AR")}</p>
-            <button>Finalizar</button>
+            <button className="btn-finish" onClick={checkout}>Finalizar Compra</button>
         </article>
     )
-
 };

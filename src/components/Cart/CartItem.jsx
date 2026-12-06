@@ -5,7 +5,12 @@ export const CartItem = ({item}) => {
     const {removeItem} = useCart()
     return(
         <Item {...item}>
-            <button className="btn btn-delete" onClick={() => removeItem(item.id)}>Eliminar</button>
+            <button 
+                className="btn btn-delete" 
+                onClick={() => removeItem(item.id)}
+            >
+                Eliminar
+            </button>
         </Item>
     )
 };

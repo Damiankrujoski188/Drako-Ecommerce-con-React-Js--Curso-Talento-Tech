@@ -26,7 +26,7 @@ export const CartView = () => {
                     <p>Tu carrito esta vacio</p>
                     <small>Agrega productos para realizar una compra</small>
                    </> 
-                )};
+                )}
             </div>
         </section>
     )

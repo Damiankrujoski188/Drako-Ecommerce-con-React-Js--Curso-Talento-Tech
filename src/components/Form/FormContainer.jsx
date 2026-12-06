@@ -39,11 +39,9 @@ export const FormContainer = () => {
 
         }else{
             setErrors({});
-            console.log(errors);
+            // console.log(errors);
             setFormData(valoresInciales);
             setEnviado(true)
-
-        
         }
     }
 

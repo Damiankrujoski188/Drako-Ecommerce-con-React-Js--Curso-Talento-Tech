@@ -1,10 +1,10 @@
 import "./Item.css";
 
-export const Item = ({nombre, descripcion, precio, imagen, categoria, children }) =>{
+export const Item = ({nombre, descripcion, precio, imagen, categoria, clase="default", children }) =>{
     return (
-        <article className="cards">
+        <article className= {`cards ${clase === "row" ? "cards-row" : ""}`}>
             <div className="card-img">
-                <img src={`${import.meta.env.BASE_URL}${imagen}`} alt={nombre}/>
+                <img src={imagen} alt={nombre}/>
             </div>
 
             <div className="card-body">
@@ -14,8 +14,9 @@ export const Item = ({nombre, descripcion, precio, imagen, categoria, children }
                 <p className="card-description">{descripcion}</p>
                 
                 <div className="price-row">
-                    <p className="card-price">${Number(precio).toLocaleString("es-AR")}</p>
-                    {/* <span className="old-price">$20.000</span> */}
+                    <p className="card-price">
+                        ${Number(precio).toLocaleString("es-AR")}
+                    </p>
                 </div>
 
                 <div className="card-controls">
