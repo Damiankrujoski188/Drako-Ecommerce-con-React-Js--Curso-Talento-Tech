@@ -5,7 +5,7 @@ import App from './App.jsx'
 //Importamos BrowserRouter que envuelve a app para habilitar enrutamiento en la app. Lo cual permite usar rutas dentro de la app
 import { BrowserRouter } from 'react-router-dom';
 import { CartProvider } from './context/CartContext.jsx';
-import { AuthProvider } from './Context/AuthContext.jsx';
+import { AuthProvider } from './context/AuthContext.jsx';
 
 
 createRoot(document.getElementById('root')).render(
