@@ -23,7 +23,7 @@ export const ItemDetailContainer = () => {
     },[idItem]);
 
 
-    if(loading) return <p>Cargando detalles del producto</p>;
+    if(loading) return <p className="loading-page">Cargando detalles del producto</p>;
     if(error) return <p>{error}</p>;
 
 

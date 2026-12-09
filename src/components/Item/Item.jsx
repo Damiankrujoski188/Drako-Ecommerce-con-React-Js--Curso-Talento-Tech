@@ -1,8 +1,8 @@
 import "./Item.css";
 
-export const Item = ({nombre, descripcion, precio, imagen, categoria, clase="default", children }) =>{
+export const Item = ({nombre, descripcion, precio, imagen, categoria, children }) =>{
     return (
-        <article className= {`cards ${clase === "row" ? "cards-row" : ""}`}>
+        <article className= "cards">
             <div className="card-img">
                 <img src={imagen} alt={nombre}/>
             </div>

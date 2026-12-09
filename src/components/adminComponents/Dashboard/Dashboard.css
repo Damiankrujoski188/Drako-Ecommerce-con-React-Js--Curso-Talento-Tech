@@ -1,0 +1,61 @@
+.dashboard {
+  max-width: 950px;
+  margin: 2rem auto;
+  padding: 2rem;
+
+  background: #151515;
+  border: 1px solid var(--borderCard);
+  border-radius: 14px;
+
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------- HEADER ---------- */
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding-bottom: 1.5rem;
+  margin-bottom: 2rem;
+
+  border-bottom: 1px solid var(--borderCard);
+}
+
+.dashboard-header h2 {
+    font-family: var(--font-title);
+    font-size: 2rem;
+}
+
+.header-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.dashboard-body{
+    border:2px solid red;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 10px;
+    background-color: var(--navy);
+    border-radius: var(--borderRadius);
+    border: 2px solid var(--navy-2);
+
+}
+
+.dashboard-actions{
+  display: flex;
+  gap: 1rem;
+}
+
+.dashboard-actions .disabled {
+    text-decoration: none;
+    opacity: 0.45;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+
+

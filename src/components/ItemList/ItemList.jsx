@@ -4,16 +4,18 @@ import "./ItemList.css";
 
 export const ItemList = ({productos}) => {
     return(
-        <div className="grid-products">
-            {(!productos.length) ? 
-                <p>No hay produtos</p> :
-                 productos.map( product => (
-                    <Link style={{textDecoration:"none"}} to={`/producto/${product.id}`} key={product.id}>
-                        <Item {...product}/>
-                    </Link>
-                )
+        <>
+            {(!productos.length) ? (
+                <p className="sin-productos">No hay productos</p>) :(
+                <div className="grid-products">
+                    {productos.map( product => (
+                        <Link style={{textDecoration:"none"}} to={`/producto/${product.id}`} key={product.id}>
+                            <Item {...product}/>
+                        </Link>
+                    ))}
+                </div> 
             )}
-        </div>
+        </>
     )
     
 }

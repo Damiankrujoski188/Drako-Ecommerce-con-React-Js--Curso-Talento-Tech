@@ -3,14 +3,14 @@ import { ModalSucces } from "./ModalSuccess/ModalSuccess.jsx";
 
 export const FormUI = ({onChange, onSubmit, onReset, errors, formData, enviado}) => {
      return (
-            <section class= "contact">
+            <section className="contact">
                 <div className="contact-container">
                     <div className="form-header">
                         <h2>Contacto</h2>
                         <p>Complete con tus datos y deja un mensaje para poder comunicarte</p>
                     </div>
 
-                    <form class="form-contact"  onSubmit={onSubmit}>
+                    <form className="form-contact"  onSubmit={onSubmit}>
                         <div className="form-group">
                             <label htmlFor="name">Nombre</label>
                             <input
@@ -60,11 +60,13 @@ export const FormUI = ({onChange, onSubmit, onReset, errors, formData, enviado})
                             <button className="btn btn-reset" onClick={onReset} type="button">Resetear</button>
                         </div>
                         
-                        {Object.values(errors).length > 0 && (
+                        {Object.values(errors).some(error => error) && (
                             <div className="form-errors">
-                                {Object.values(errors).map((error,index) => (
-                                    <p key={index}>* {error}</p>
-                                ))}
+                                {Object.values(errors)
+                                    .filter(error => error)
+                                    .map((error, index) => (
+                                        <p key={index}>* {error}</p>
+                                    ))}
                             </div>
                         )}
 

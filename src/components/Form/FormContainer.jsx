@@ -23,9 +23,10 @@ export const FormContainer = () => {
     //Manejo
     const handleChange = (e) => {
         const {name, value} = e.target;
-        
-        const updatedData = {...formData, [name]: value };
-        setFormData(updatedData);
+        setFormData(prev => {return {...prev, [name]:value}});
+        // const updatedData = {...formData, [name]: value };
+        setErrors(prev => {return {...prev, [name]:""}});
+        // setFormData(updatedData);
         setEnviado(false);
     }
 

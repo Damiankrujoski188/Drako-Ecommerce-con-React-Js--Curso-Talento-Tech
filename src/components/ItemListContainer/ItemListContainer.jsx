@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react"
 import { ItemList } from "../ItemList/ItemList";
 import { getProducts } from "../../services/productService";
+import "./ItemListContainer.css"
 
 export const ItemListContainer = () => {
     const [products, setProducts] = useState([]);
@@ -14,7 +15,7 @@ export const ItemListContainer = () => {
             .finally(() => setLoading(false));
     }, [])
 
-    if(loading) return <p>Cargando Productos</p>;
+    if(loading) return <p className="loading-page">Cargando Productos...</p>;
     if(errors) return <p>{errors}</p>
 
     return(

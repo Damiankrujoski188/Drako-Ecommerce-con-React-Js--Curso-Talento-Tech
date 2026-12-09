@@ -24,6 +24,7 @@
     --backgroundCards: #151515 ;
     --borderCard : #222;
     --font-title: "Roboto Condensed" ;
+    --font-description:"Bebas Neue" ;
     --black: #080808;
     --white: #f4f4f4;
     --gray: #141414;
@@ -61,6 +62,7 @@
 body{
     background-color: var(--dark-color);
     font-family: 'Roboto', sans-serif;
+    color: var(--white-color);
 }
 
 

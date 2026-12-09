@@ -1,4 +1,4 @@
-import { useCart } from "../Context/CartContext"
+import { useCart } from "../../context/CartContext"
 import { CartList } from "./CartList";
 import { CartSummary } from "./CartSummary";
 import "./CartView.css"
@@ -10,11 +10,9 @@ export const CartView = () => {
 
     return(
         <section className="cart-container">
-            <div className="cart-top">
-                <h3>Tu carrito de compras</h3>
-            </div>
+            <h1>Tu carrito de compras</h1>
 
-            <div className="car-body">
+            <div className="cart-body">
                 {cart.length ? (
                     <> 
                         <CartList/> 
@@ -22,9 +20,11 @@ export const CartView = () => {
                     </>
                 ) : ( 
                    <>
-                    <span>🛒</span>
-                    <p>Tu carrito esta vacio</p>
-                    <small>Agrega productos para realizar una compra</small>
+                   <div className="empty-cart">
+                        <span>🛒</span>
+                        <p>Tu carrito esta vacio</p>
+                        <small>Agrega productos para realizar una compra</small>
+                   </div>
                    </> 
                 )}
             </div>

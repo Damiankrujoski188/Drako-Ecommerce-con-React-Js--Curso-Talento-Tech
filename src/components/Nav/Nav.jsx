@@ -1,6 +1,6 @@
 import {Link} from "react-router-dom";
 import "./Nav.css";
-import { useCart } from "../Context/CartContext";
+import { useCart } from "../../context/CartContext";
 
 export const Nav = () => {
     const {getTotalItems} = useCart();

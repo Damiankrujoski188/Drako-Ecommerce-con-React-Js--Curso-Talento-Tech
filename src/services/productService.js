@@ -1,4 +1,4 @@
-import { collection, doc, getDoc, getDocs } from "firebase/firestore";
+import { addDoc, collection, doc, getDoc, getDocs } from "firebase/firestore";
 import {db} from "../firebase/config.js";
 
 /* 
@@ -7,9 +7,11 @@ import {db} from "../firebase/config.js";
     CREAMOS LA REFERENCIA A LA COLECCION : "products"
 */
 const productsRef = collection(db, "products");
-/* ----------------------------------------------------------- */
-/*                   OBTENER PRODUCTOS                         */
-/* ----------------------------------------------------------- */
+
+/* -------------------------------------------------------------------------- */
+/*                              OBTENER PRODUCTOS                             */
+/* -------------------------------------------------------------------------- */
+
 export const getProducts = async () => {
     try{
         //Esto no nos trae el objeto products directo, sino un tipo especial de Firestore.
@@ -27,9 +29,9 @@ export const getProducts = async () => {
     }
 }
 
-/* ----------------------------------------------------------- */
-/*            OBTENER PRODUCTOS POR ID                         */
-/* ----------------------------------------------------------- */
+/* -------------------------------------------------------------------------- */
+/*                          OBTENER PRODUCTOS POR ID                          */
+/* -------------------------------------------------------------------------- */
 
 export const getProductById = async (id) => {
     try{
@@ -53,4 +55,21 @@ export const getProductById = async (id) => {
 };
 
 
+/* -------------------------------------------------------------------------- */
+/*                              ALTA DE PRODUCTO                              */
+/* -------------------------------------------------------------------------- */
 
+export const createProduct = async(prod) => {
+    try{
+        const docRef = await addDoc(productsRef, prod);
+        return docRef.id; //opcional
+
+    }catch(error){
+        console.log("Error al crear producto: ", error);
+        throw error;
+        
+    }
+
+
+
+} 
